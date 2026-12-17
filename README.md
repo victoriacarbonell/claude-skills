@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="claude-skills: a collection of skills for Claude that I build and use in my own work" src="assets/banner-light.svg" width="100%">
+</picture>
+
 # claude-skills
 
 A collection of skills for Claude that I build and use in my own work. Each skill lives in its own folder with a `SKILL.md` (the instructions Claude follows) and a `README.md` (what it does and how to use it).
