@@ -17,7 +17,7 @@ On a large task that can be split into parts, does `model-router` reduce cost wi
 | Skill installed | No | Yes, at project level |
 | Prompt | Identical | Identical |
 | Main model | Opus | Opus |
-| Repository | Fresh clone of [nutri-app](https://github.com/victoriacarbonell/nutri-app) | Fresh clone of nutri-app |
+| Repository | Fresh clone of nutri-app | Fresh clone of nutri-app |
 | Session | New, no prior context | New, no prior context |
 
 Run B uses the same prompt with no extra hint, so it also tests whether the skill activates by itself. If it does not, that is recorded as a result and a third run (B2) repeats the task with `split it` added at the end of the prompt.
@@ -52,10 +52,12 @@ Why this task: it mixes mechanical work (35 file summaries), medium work (the AP
 
 ## How to run it
 
+nutri-app was public when the test was run and is private now, so this exact test can no longer be repeated from outside. The steps work with any other repository: replace `<repository-url>` with its address and adapt the folders in the prompt.
+
 ```bash
 git clone https://github.com/victoriacarbonell/claude-skills
-git clone https://github.com/victoriacarbonell/nutri-app run-a
-git clone https://github.com/victoriacarbonell/nutri-app run-b
+git clone <repository-url> run-a
+git clone <repository-url> run-b
 
 # Install the skill for Run B only, at project level
 mkdir -p run-b/.claude/skills
