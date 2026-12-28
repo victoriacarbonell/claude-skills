@@ -16,7 +16,8 @@ Studying straight from slides is slow, and generic summaries skip what actually 
 6. **Adds a game layer.** XP for exploring, playing and answering, ranks named after the subject, streak multipliers and key-number cards earned as rewards. Progress is saved in the browser.
 7. **Locks levels behind checkpoints.** The material is split into levels in prerequisite order, with a level map. Each level ends with 2 or 3 questions; answer them all correctly to open the next one. A review mode unlocks everything before the exam.
 8. **Generates the quizzes.** A question bank with three difficulty levels and plausible distractors, a quiz per topic with "Shuffle and retry", a final challenge or configurable mock exam and 25 to 40 key-number flashcards.
-9. **Checks before delivering.** Validates the script, runs the page in jsdom, tests every slider, mini-game and lock, checks calculator results by hand and makes sure every key figure comes from the material.
+9. **Remembers your mistakes.** Questions you miss go to a "Review my mistakes" section until you answer them correctly in two different review rounds.
+10. **Checks before delivering.** Validates the script, runs the page in jsdom, tests every slider, mini-game and lock, checks calculator results by hand and makes sure every key figure comes from the material.
 
 ## Output
 
